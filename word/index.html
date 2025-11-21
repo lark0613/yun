@@ -1,0 +1,36 @@
+<!DOCTYPE html>
+<html lang="zh">
+<head>
+    <meta charset="UTF-8">
+    <meta http-equiv="cache-control" content="no-cache, no-store, must-revalidate"> 
+    <meta http-equiv="pragma" content="no-cache"> 
+    <meta http-equiv="expires" content="0"> 
+    <meta name="viewport" content="width=device-width,initial-scale=1.0, minimum-scale=1.0, maximum-scale=1.0, user-scalable=no"/>
+    <meta name="author" content="deart-夕&幕伞科技">
+    <title>留言板</title>
+    <link rel="stylesheet" type="text/css" href="../css/Wordstyle.css"> 
+    <link rel="shortcut icon" href="../images/icon/word.ico">
+</head>
+<body>
+    <div class="message-board">
+        <h1>痕迹</h1>
+        
+        <div class="message-form">
+            <form action="https://yun.zt-love.top/word/save_message.php" method="post">
+                <p>
+                    <label for="name">昵称(最多6字):</label><br>
+                    <input type="text" id="name" name="name" maxlength="6" required>
+                </p>
+                <p>
+                    <label for="message">留言内容 (最多10字):</label><br>
+                    <textarea id="message" name="message" maxlength="10" required></textarea>
+                </p>
+                <button type="submit">提交留言</button>
+            </form>
+        </div>
+
+        <div id="messages">
+            <div class="message-note"><strong>deart</strong><div class="message-time">2025-06-01 13:24:32</div><p>端午安康</p></div><div class="message-note"><strong>deart夕</strong><div class="message-time">2025-05-05 09:50:49</div><p>无聊</p></div><div class="message-note"><strong>deart夕</strong><div class="message-time">2025-01-23 22:20:52</div><p>为了更好的明天...</p></div>        </div>
+    </div>
+</body>
+</html>

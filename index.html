@@ -1,0 +1,268 @@
+<!DOCTYPE html>
+<html lang="zh">
+
+<head>
+    <meta charset="UTF-8">
+    <meta http-equiv="X-UA-Compatible" content="IE=edge">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta content="Deart-夕的航标" name="keywords" />
+    <meta name="description" content="冬原上的小屋，欢迎回家！">
+    <link rel="shortcut icon" href="images/icon/deart.png">
+    <title>Deart-夕的航标</title>
+    <!-- jQuery -->
+    <script src="https://lf26-cdn-tos.bytecdntp.com/cdn/expire-1-y/jquery/3.6.0/jquery.min.js"></script>
+    <!-- 引入样式 -->
+    <link rel="stylesheet" type="text/css" href="css/Deart_style.css">
+    <link rel="stylesheet" type="text/css" href="css/Deart_font.css">
+    <link rel="stylesheet" type="text/css" href="css/Deart_loading.css">
+    <link rel="stylesheet" type="text/css" href="css/Deart_mobile.css">
+    <link rel="stylesheet" type="text/css" href="css/Deart_animation.css">
+    <!-- Izitoast -->
+    <link rel="stylesheet" href="https://lf3-cdn-tos.bytecdntp.com/cdn/expire-1-y/izitoast/1.4.0/css/iziToast.min.css">
+    <script type="text/javascript"
+        src="https://lf26-cdn-tos.bytecdntp.com/cdn/expire-1-y/izitoast/1.4.0/js/iziToast.min.js">
+    </script>
+    <!-- IE Out -->
+    <script>
+    </script>
+</head>
+
+<body>
+    <!-- 背景图片 -->
+    <div class="bg-all">
+        <img id="bg" onerror="this.classList.add('error');"></img>
+        <div class="cover"></div>
+    </div>
+    <!--<img src="https://visitor-badge.laobi.icu/badge?page_id=yun.zt-love" alt="visitor badge"/>-->
+    <!-- 主体内容 -->
+    <section id="section" class="section">
+        <div id="content">
+            <div class="con">
+                <!-- 时间 -->
+                <div class="tool-all">
+                    <div class="time">
+                        <span id="time_text"><span id="point"></span></span>
+                        <span id="day"></span>
+                    </div>
+                </div>
+                <!-- 搜索框 -->
+                <div class="close_sou"></div>
+                <div class="sou">
+                    <form class="search" action="https://www.baidu.com/s" target="_Blank">
+                        <div class="all-search">
+                            <div class="se" title="点击切换搜索引擎" style="display: none;">
+                                <i id="icon-se" class="iconfont icon-baidu"></i>
+                            </div>
+                            <input class="wd" type="text" name="wd" placeholder="千叶一下，你就知道" autocomplete="off"/>
+                            <div class="sou-button">
+                                <div class="s" id="s-button"  style="display: none;">
+                                    <i id="icon-sou" class="iconfont icon-sousuo"></i>
+                                </div>
+                            </div>
+                        </div>
+                        <input type="submit" id="search-submit" style="display: none;">
+                    </form>
+                    <div id="keywords" style="display: none;"></div>
+                    <div class="search-engine" style="display: none;">
+                        <div class="search-engine-list">
+                            <div class="se-li">
+                                <a class="se-li-text" data-url="https://www.baidu.com/s" data-name="wd"
+                                    data-icon="iconfont icon-baidu">
+                                    <i id="icon-sou-list" class="iconfont icon-sousuo"></i>
+                                    <span>百度</span>
+                                </a>
+                            </div>
+                            <div class="se-li" data-url="https://cn.bing.com/search" data-name="q"
+                                data-icon="iconfont icon-bing">
+                                <a class="se-li-text">
+                                    <i id="icon-sou-list" class="iconfont icon-bing"></i>
+                                    <span>必应</span>
+                                </a>
+                            </div>
+                            <div class="se-li" data-url="https://www.google.com/search" data-name="q"
+                                data-icon="iconfont icon-google">
+                                <a class="se-li-text">
+                                    <i id="icon-sou-list" class="iconfont icon-google"></i>
+                                    <span>谷歌</span>
+                                </a>
+                            </div>
+                            <div class="se-li" data-url="https://www.google.com/search" data-name="q"
+                            data-icon="iconfont icon-google">
+                            <a class="se-li-text">
+                                <span>bilibili</span>
+                            </a>
+                        </div>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- 书签页 -->
+                <div class="mark" style="display: none;">
+                    <div class="tab">
+                        <div class="tab-item active">常用</div>
+                    </div>
+                    <div class="content products">
+                        <!-- 常用 -->
+                        <div class="mainCont selected">
+                            <div class="quick-alls">
+                                <div class="quicks">
+                                    <a href="ksirwatch.html" target="_blank">
+                                        <img src="images/icon/favicon.ico" class="iconcss"> ksir-watch
+                                    </a>
+                                </div>
+                                <div class="quicks">
+                                    <a href="Applicaation/index.html" target="_blank">
+                                        <img src="images/icon/favicon.ico" class="iconcss"> ksir软件库
+                                    </a>
+                                </div>
+                                <div class="quicks">
+                                    <a href="word/index.html" target="_blank">
+                                        <img src="images/icon/favicon.ico" class="iconcss"> ksir留言板
+                                    </a>
+                                </div>
+                                <div class="quicks">
+                                    <a href="chatgpt/index.html" target="_blank">
+                                        <img src="images/icon/favicon.ico" class="iconcss"> ksirAI
+                                    </a>
+                                </div>
+                                <div class="quicks">
+                                    <a href="https://chat.openai.com/" target="_blank">
+                                        <img src="images/icon/chatgpt.png" class="iconcss"> ChatGPT
+                                    </a>
+                                </div>
+                                <div class="quicks">
+                                    <a href="https://BiliBili.com" target="_blank">
+                                        <img src="images/icon/bilibili.ico" class="iconcss"> BiliBili
+                                    </a>
+                                </div>
+                                <div class="quicks">
+                                    <a href="https://www.30aitool.com/" target="_blank">
+                                        <img src="https://yuanone-blog-picture.oss-cn-beijing.aliyuncs.com/icon/30Tools.png" class="iconcss"> 30Tools
+                                    </a>
+                                </div>
+                                <div class="quicks">
+                                    <a href="https://github.com/" target="_blank">
+                                        <img src="images/icon/github.jfif.html" class="iconcss"> Github
+                                    </a>
+                                </div>
+                                <div class="quicks">
+                                    <a href="https://pixiv.net/" target="_blank">
+                                        <img src="images/icon/pixiv.png" class="iconcss"> Pixiv
+                                    </a>
+                                </div>
+                                <div class="quicks">
+                                    <a href="https://www.mtyy1.com/" target="_blank" title="资源相对齐全、没啥广告、速度快">
+                                        <img src="images/icon/mtyy1.ico" class="iconcss"> 麦田影院
+                                    </a>
+                                </div> 
+                                <div class="quicks">
+                                    <a href="https://icon.wuruihong.com/" target="_blank">
+                                        <img src="images/icon/wuruihong.png" class="iconcss"> 图标工厂
+                                    </a>
+                                </div>
+                                <div class="quicks">
+                                    <a href="https://www.ddosi.org/" target="_blank">
+                                        <img src="images/icon/ddosi.png" class="iconcss"> 🔰雨苁ℒ🔰
+                                    </a>
+                                </div>
+                                <div class="quicks">
+                                    <a href="https://10-minutemail.com/" target="_blank">
+                                        <img src="images/icon/10-minutemail.ico" class="iconcss"> 10min临时邮箱
+                                    </a>
+                                </div>
+                                <div class="quicks">
+                                    <a href="https://dashboard.locyanfrp.cn/" target="_blank">
+                                        <img src="images/icon/locyanfrp.ico" class="iconcss"> 内网穿透
+                                    </a>
+                                </div>
+                                <div class="quicks">
+                                    <a href="https://mail.google.com/mail" target="_blank">
+                                        <img src="images/icon/gmail.ico" class="iconcss"> 谷歌邮箱
+                                    </a>
+                                </div>
+                                <div class="quicks">
+                                    <a href="https://api.vore.top/" target="_blank">
+                                        <img src="images/icon/vore.ico" class="iconcss"> VORE-API
+                                    </a>
+                                </div>
+                                <div class="quicks">
+                                    <a href="https://www.namesilo.com/" target="_blank">
+                                        <img src="images/icon/namesilo.ico" class="iconcss"> cheep域名
+                                    </a>
+                                </div>
+                                <div class="quicks">
+                                    <a href="https://www.meiguodizhi.com/" target="_blank">
+                                        <img src="images/icon/meiguodizhi.ico" class="iconcss"> 美国地址生成器
+                                    </a>
+                                </div>
+                                <div class="quicks">
+                                    <a href="https://app.tuta.com/mail/" target="_blank">
+                                        <img src="images/icon/tuta.png" class="iconcss"> tuta
+                                    </a>
+                                </div>
+                                <div class="quicks">
+                                    <a href="https://5sim.net/" target="_blank">
+                                        <img src="images/icon/5sim.png" class="iconcss"> 虚拟SMS
+                                    </a>
+                                </div>
+                                <div class="quicks">
+                                    <a href="https://n.fwcloud.me/" target="_blank">
+                                        <img src="images/icon/fwcloud.ico" class="iconcss">  蜂窝云
+                                    </a>
+                                </div>
+                                <div class="quicks">
+                                    <a href="https://idc.prolzy.com/" target="_blank">
+                                        <img src="images/icon/prolzy.ico" class="iconcss"> 量芯云
+                                    </a>
+                                </div>
+                                <div class="quicks">
+                                    <a href="https://yandex.com/images/" target="_blank">
+                                        图片，壁纸
+                                    </a>
+                                </div>
+                                <div class="quicks">
+                                    <a href="https://www.12gamebbs.com/" target="_blank">
+                                        12games
+                                    </a>
+                                </div>
+                                <div class="quicks">
+                                    <a href="https://account.aliyun.com/login/" target="_blank">
+                                        阿里云
+                                    </a>
+                                </div>
+                                <div class="quicks">
+                                    <a href="https://www.youtube.com/" target="_blank">
+                                        YouTube
+                                    </a>
+                                </div>
+                                <div class="quicks">
+                                    <a href="https://dash.cloudflare.com/" target="_blank">
+                                        Cloudflare
+                                    </a>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+        
+        <!-- 版权信息 -->
+        <div class="foot">
+            <div class="power">Copyright&nbsp;&copy;&nbsp;2020
+                <script>
+                    document.write(' - ' + (new Date()).getFullYear())
+                </script>&nbsp;<a href="index.html">deart-夕</a>&nbsp;&amp;&nbsp;
+                Made&nbsp;by&nbsp;<a href="https://github.com/CraftYouMe/sksir-new" target="_blank">Sksir</a>
+            </div>
+        </div>
+    </section>
+    <!-- 主体内容结束 -->
+     
+    <!-- JS -->
+    <script type="text/javascript" src="js/Deart_main.js"></script>
+    <script type="text/javascript" src="js/Deart_set.js"></script>
+    <script type="text/javascript" src="js/Deart_js.cookie.js"></script>
+</body>
+
+</html>
